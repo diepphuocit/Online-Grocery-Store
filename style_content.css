@@ -1,0 +1,51 @@
+.container_product{
+    background-color: #F3F3F8;
+    border: 1px solid black;
+    width: 90%;
+    margin-left: 5%;
+}
+.image_product{
+    width: 200px;
+    height: 200px;
+}
+.khung{
+    border: 3px red solid;
+    display: flex;
+    flex-wrap: wrap;
+}
+.san_pham{
+    display: flex;
+    width: 200px;
+    flex-direction: column;
+    border: 3px black solid;
+    margin-top: 2%;
+    margin-left:4% ;
+}
+.btn_delete{
+    
+    display:flex;
+    justify-content: flex-end;
+}
+.btn{
+    background-color: pink;
+    width: 14%;
+}
+
+.text{
+    color:black;
+}
+.sp{
+    display: flex;
+    width: 100%;
+}
+.sp_1{
+    width: 85%;
+    text-align: left;
+}
+.sp_2{
+    width: 15%;
+    text-align: right;
+}
+.text:hover{
+    text-decoration: underline;
+}

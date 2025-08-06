@@ -1,0 +1,371 @@
+*{
+    padding:0;
+    margin: 0;
+    font-family: "Roboto", sans-serif;
+}
+.body_form_product{
+    background-image: url(contents/Gigi_background.jpg);
+    background-size: 100% 115%;
+    background-repeat: no-repeat;
+    height: 805px;
+}
+.container_form_product{
+    margin-top: 2%;
+    margin-bottom: 2%;
+    margin-left: 10%;
+    border-radius:10px ;
+    width: 600px;
+    height: auto;
+    background-color: #F5F5F7;
+    display: grid;
+    grid-template-columns: 600px;
+    grid-template-rows: repeat(13,auto);
+    grid-template-areas: 
+    "aa"
+    "bb"
+    "cc"
+    "dd"
+    "ee"
+    "ff"
+    "gg"
+    "hh"
+    "jj"
+    "kk"
+    "oo"
+    "uu"
+    "mm";
+}
+/*.container_product{
+    margin-left: 10%;
+    margin-top: 2%;
+    border-radius:10px ;
+    width: 600px;
+    height: auto;
+    background-color: #F5F5F7;
+    display: grid;
+    grid-template-columns: 600px;
+    grid-template-rows: repeat(13,auto);
+    grid-template-areas: 
+    "aa"
+    "bb"
+    "cc"
+    "dd"
+    "ee"
+    "ff"
+    "gg"
+    "hh"
+    "jj"
+    "kk"
+    "oo"
+    "uu"
+    "mm";
+}*/
+.thetieude{
+    grid-area: aa;
+    width: 600px;
+    height: 10vh;
+    text-align: center;
+}
+.themsanpham{
+    margin-top: 2%;
+}
+.form-group1{
+    grid-area: bb;
+    width: 600px;
+    height: 5vh;
+    text-align: center;
+}
+.form-group2-0{
+    grid-area: a1;
+    width: 600px;
+    height: 5vh;
+    text-align: center;
+}
+.form-group2-1{
+    grid-area: a2;
+    width: 600px;
+    height: 5vh;
+    text-align: center;
+}
+#ip_loai{
+    width: 400px;
+    height: 70%;
+    margin-top: 0.5%;
+}
+.text{
+    font-size: 20px;
+}
+.form-group2{
+    grid-area: cc;
+    width: 600px;
+    height: 5vh;
+    text-align: center;
+}
+#ip_name{
+    width: 400px;
+    height: 70%;
+    margin-top: 0.5%;
+}
+.form-group3{
+    grid-area: dd;
+    width: 600px;
+    height: 5vh;
+    text-align: center;
+}
+#ip_image{
+    width: 400px;
+    height: 70%;
+    margin-top: 0.5%;
+    border: 1px solid black;
+}
+#ip_price{
+    width: 400px;
+    height: 70%;
+    margin-top: 0.5%;
+}
+.ingiamgia{
+    width: 400px;
+    height: 70%;
+    margin-top: 0.5%;
+}
+.form-group4{
+    grid-area: ee;
+    width: 600px;
+    height: 5vh;
+    text-align: center;
+}
+.form-group5{
+    grid-area: ff;
+    width: 600px;
+    height: 5vh;
+    text-align: center;
+}
+.form-group6{
+    grid-area: gg;
+    width: 600px;
+    height: 5vh;
+    text-align: center;
+}
+.form-group7{
+    grid-area: hh;
+    width: 600px;
+    height: 5vh;
+    text-align: center;
+}
+.form-group8{
+    grid-area: jj;
+    width: 600px;
+    height: 10vh;
+    text-align: center;
+}
+.form-group9{
+    grid-area: kk;
+    width: 600px;
+    height: 5vh;
+    text-align: center;
+}
+#accept{
+    width: 50%;
+    height: 70%;
+    margin-top: 1%;
+    border-radius:5px;
+}
+#cancel{
+    height: 70%;
+    width: 50%;
+    margin-top:1% ;
+    border-radius: 5px;
+}
+.form-group10{
+    grid-area: oo;
+    width: 600px;
+    height: 5vh;
+    text-align: center;
+}
+.form-group11{
+    grid-area: uu;
+    width: 600px;
+    height: 5vh;
+    text-align: center;
+    display: grid;
+    grid-template-columns: repeat(2,300px);
+    grid-template-rows: auto;
+    grid-template-areas: "aa bb";
+}
+.vung1{
+    width: 300px;
+    height: auto;
+    grid-area: aa;
+    text-align: end;
+    margin-right: 2%;
+}
+.vung2{
+    width: 300px;
+    height: auto;
+    grid-area: bb;
+    text-align: start;
+    margin-left: 2%;
+}
+.thongbaoloi1{
+    grid-area: mm;
+    width: 600px;
+    height: 5vh;
+    text-align: center;
+}
+
+body{
+    background-color: #F3F3E0;
+}
+#buy-amount{
+    display: flex;
+}
+#buy-amount button{
+    width: 35px;
+    height: 35px;
+    background: none;
+    outline: none;
+    border: 2px solid #ececec;
+    cursor: pointer;
+}
+#buy-amount button:hover{
+    background-color: #ececec;
+}
+#buy-amount button svg{
+    background-color: #909090;
+}
+#buy-amount button svg:hover{
+    background-color: #4f4f4f;
+}
+#buy-amount #amount{
+    width: 40px;
+    height:30px;
+    text-align: center;
+    border: 2px solid #ececec;
+}
+.main{
+    display:grid;
+    grid-template-columns:40% 60%;
+    grid-template-rows: 100%;
+    grid-template-areas: "aa bb";
+}
+.hinhanh{
+    grid-area: aa;
+    text-align: center;
+    background-color: silver;
+}
+.thongtin{
+    grid-area:bb;
+    border: 1px black solid;
+}
+.tensp{
+    color: red;
+    margin-left: 1%;
+}
+.product_name{
+    border: 1px solid black;
+    text-align: center;
+    margin-bottom: 5%;
+    font-size: 20pt;
+}
+.chu{
+    margin-left: 1%;
+    margin-top: 1%;
+    font-size: 18pt; 
+}
+
+.thong_bao_gio_hang{
+    font-size: 0;
+    width: 0;
+    height: 0;
+}
+.hien_tb{
+    position: fixed;
+    width: auto;
+    height: auto;
+    background-color: silver;
+    font-size: 18px;
+    text-align: center;
+    top: 50%;
+    right: 0%;
+    z-index: 1000;
+}
+.xoa_tb{
+    font-size: 0;
+    width: 0;
+    height: 0;
+}
+.imgsd{
+    width: 100%;
+    height: auto;
+}
+
+.comments{
+    background-color: snow;
+}
+.khungbinhluan{
+    width: 100%;
+    height: 180px;
+    display: grid;
+    grid-template-columns: 60% 40%;
+    grid-template-rows: 30px 100px;
+    grid-template-areas: 
+    "aa aa"
+    "bb cc";
+}
+.guest_name{
+    grid-area: aa;
+    height: 30px;
+    width: 100%;
+    position: relative;
+}
+.user_comment{
+    grid-area:bb;
+    height: 100px;
+    width: 100%;
+    position: relative;
+}
+.user_enter{
+    grid-area:cc;
+    height: 100px;
+    width: 100%;
+    position: relative;
+}
+.comment{
+    position: absolute;
+    top:0;
+    left:10%;
+    transform: translate(-10%,0);
+    resize: none;
+    width: 90%;
+}
+.nutgui{
+    position: absolute;
+    top:300px;
+    left:-40px;
+    transform: translate(40px,-300px);
+}
+.ten{
+  margin-left: 0.5%;
+}
+.comment_area{
+    margin-left: 0.5%;
+    width: 54.5%;
+}
+.nutbam{
+    width:20px;
+    height:20px;
+    background-color: pink;
+}
+.vung_chua_them_gio_hang{
+    position: relative;
+}
+.Add{
+    height:100%;
+    margin-left: 3%;
+    position: absolute;
+    left:6%;
+    top:0;
+}
+.gui_gio_hang{
+    position: relative;
+}

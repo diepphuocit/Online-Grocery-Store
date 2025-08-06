@@ -1,0 +1,51 @@
+.container{
+    position: absolute;
+    width: 80%;
+    color: brown;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color:  #F3F3E0;
+    margin: 5% 0 0 10%;
+}
+h1{
+    text-align: center;
+}
+.add_item {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Khoảng cách giữa các dòng */
+}
+
+.form-group {
+    display: flex;
+    align-items: center;
+    gap: 10px; /* Khoảng cách giữa label và input */
+}
+
+.form-group label {
+    flex: 0 0 150px; /* Chiều rộng cố định cho nhãn */
+    text-align: right;
+}
+
+.form-group input, .form-group textarea {
+    flex: 1; /* Input sẽ chiếm không gian còn lại */
+    margin-right: 5%;
+    margin-left: 2%;
+}
+
+#accept, #cancel{
+    margin-left: 40%;
+    width: 15%;
+    height: 25px;
+    background-color: burlywood;
+    color: azure;
+    transition: all;
+}
+#accept:hover{
+    background-color: cadetblue;
+}
+#cancel:hover{
+    background-color: cadetblue;
+}
+#cancel{
+    margin-bottom: 3%;
+}

@@ -1,0 +1,330 @@
+*{
+    padding:0;
+    margin: 0;
+    font-family: "Roboto", sans-serif;
+}
+.khung_form{
+    width: 100%;
+    height: 100vh;
+    background-image: none;
+    position: relative;
+}
+.formdangki{
+    width:500px;
+    height:600px;
+    background-color: #F5F5F7;
+    position: absolute;
+    left:35%;
+    top:10%;
+    box-shadow: 0 10px 16px rgba(143, 141, 141, 0.3);
+    border-radius: 4%;
+    display:grid;
+    grid-template-columns: repeat(2,250px);
+    grid-template-rows: repeat(12,50px);
+    grid-area:
+    "kk kk"
+    "aa aa"
+    "bb bb"
+    "cc cc"
+    "dd dd"
+    "ee ee"
+    "ff ff"
+    "gg gg"
+    "hh hh"
+    "ii ii"
+    "jj jj"
+    "loi1 loi1";
+}
+.loi1{
+    grid-area: loi1;
+    text-align: center;
+    margin-left: 40%;
+    width: 300px;
+    height: 20px;
+}
+.formnhapki{
+    width:500px;
+    height:400px;
+    background-color: #F5F5F7;
+    position: absolute;
+    left:35%;
+    top:20%;
+    box-shadow: 0 10px 16px rgba(143, 141, 141, 0.3);
+    border-radius: 4%;
+    display:grid;
+    grid-template-columns: repeat(2,250px);
+    grid-template-rows: repeat(8,50px);
+    grid-template-areas: 
+    "kk kk"
+    "aa aa"
+    "bb bb"
+    "cc cc"
+    "dd dd"
+    "ee ee"
+    "ff ff"
+    "loi2 loi2";
+}
+.formdangki1{
+    width:0px;
+    height: 0px;
+    font-size: 0px;
+    display: none;
+}
+form1-1{
+    width: 0px;
+    height: 0px;
+    font-size: 0px;
+}
+.loi2{
+    grid-area: loi2;
+    width: 300px;
+    text-align: center;
+    margin-left: 40%;
+}
+.dktentk{
+    font-size:20px;
+    grid-area: aa;
+    width:500px;
+    height: 50px;
+    text-align: center;
+}
+.dktenmk{
+    font-size:20px;
+    grid-area: bb;
+    width:500px;
+    height: 50px;
+    text-align: center;
+}
+.dktenlmk{
+    font-size:20px;
+    grid-area: cc;
+    width:500px;
+    height: 50px;
+    text-align: center;
+}
+.dksdt{
+    font-size:20px;
+    grid-area: dd;
+    width:500px;
+    height: 50px;
+    text-align: center;
+}
+.dknhaptk{
+    font-size:18px;
+    grid-area: ee;
+    width:500px;
+    height: 50px;
+}
+.indktk{
+    width: 400px;
+    height: 40px;
+    margin-top:0px ;
+    margin-bottom: 20px;
+    margin-left: 50px;
+    font-size: 18px;
+}
+.dknhapmk{
+    font-size:18px;
+    grid-area: ff;
+    width:500px;
+    height: 50px;
+    display: grid;
+    grid-template-columns: 500px;
+    grid-template-rows: 50px;
+    grid-template-areas: "aa";
+}
+.indkmk{
+    width: 400px;
+    height: 40px;
+    margin-left: 50px;
+    grid-area: aa;
+    font-size: 18px;
+}
+.dknhaplmk{
+    font-size:18px;
+    grid-area: gg;
+    width:500px;
+    height: 50px;
+}
+.indklmk{
+    width: 400px;
+    height: 40px;
+    font-size: 18px;
+    margin-left: 50px;
+}
+
+.dknhapsdt{
+    font-size:18px;
+    grid-area: hh;
+    width:500px;
+    height: 50px;
+}
+.indksdt{
+    width: 400px;
+    height: 40px;
+    margin-left: 50px;
+    font-size: 18px;
+}
+.dkgui{
+    grid-area: ii;
+    width: 500px;
+    height: 50px;
+}
+.indkgui{
+    width:200px ;
+    height: 40px;
+    margin-left: 150px;
+    background-color: #C4E1F6;
+    font-size: 18px;
+    transition-property:background-color ;
+    transition-duration: 1.5s;
+    transition-timing-function: ease-in-out;
+}
+.indkgui:hover{
+    background-color: #77CDFF;
+}
+.trangdangnhap{
+    grid-area: jj;
+    width:500px;
+    height: 50px;
+    text-align: center;
+}
+.tieudedangki{
+    grid-area: kk;
+    width: 500px;
+    height: 50px;
+    text-align: center;
+    padding-bottom: 10px;
+}
+.linkdangnhap{
+    text-decoration: none;
+    transition-property:text-decoration ;
+    transition-duration: 1.5s;
+    transition-timing-function: ease-in-out;
+}
+.linkdangnhap:hover{
+    text-decoration: underline;
+}
+.dntentk{
+    width: 500px;
+    height: 50px;
+    grid-area: aa;
+    text-align: center;
+    font-size: 20px;
+}
+.dnnhaptk{
+    width: 500px;
+    height: 50px;
+    grid-area: bb;
+}
+.dntenmk{
+    width: 500px;
+    height: 50px;
+    grid-area: cc;
+    text-align: center;
+    font-size: 20px;
+}
+.dnnhapmk{
+    width: 500px;
+    height: 50px;
+    grid-area: dd;
+    display: grid;
+    grid-template-columns:  410px 50px;
+    grid-template-rows: 50px;
+    grid-template-areas: "aa bb";
+}
+.dngui{
+    width: 500px;
+    height: 50px;
+    grid-area: ee;
+}
+.trangdangki{
+    width: 500px;
+    height: 50px;
+    grid-area: ff;
+    text-align: center;
+}
+.tieudedangnhap{
+    width: 500px;
+    height: 50px;
+    grid-area: kk;
+    text-align: center;
+}
+.indntk{
+    width: 400px;
+    height: 40px;
+    margin-left: 50px;
+    font-size: 18px;
+}
+.indnmk{
+    width: 400px;
+    height: 40px;
+    grid-area: aa;
+    margin-left: 50px;
+    font-size: 18px;
+}
+.mat2{
+    width: 40px;
+    height: 40px;
+    grid-area: bb;
+    border-radius: 50%;
+    border: 1px solid black;
+    margin-left: 10px;
+}
+.indngui{
+    width: 200px;
+    height: 40px;
+    margin-left: 150px;
+    background-color: #C4E1F6;
+    transition-property:background-color ;
+    transition-duration:1.5s ;
+    transition-timing-function:ease-in-out ;
+    font-size: 18px;
+}
+.indngui:hover{
+    background-color: #77CDFF;
+}
+.linkdn{
+    width: 200px;
+    height: 40px;
+    text-decoration: none;
+    transition-property:text-decoration;
+    transition-duration:1.5s ;
+    transition-timing-function:ease-in-out ;
+}
+.linkdn:hover{
+    text-decoration: underline;
+}
+.odem{
+    position: absolute;
+    top:50%;
+    left:50%;
+    transform: translate(-50%,-50%);
+    width: 100px;
+    height: 100px;
+    background-color: #F5F5F7;
+    box-shadow: 0 10px 16px rgba(143, 141, 141, 0.3);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.so{
+    width: 50px;
+    height: 50px;
+    font-size: 30px;
+    text-align: center;
+    line-height: 50px;
+}
+.van_ban_dem_nguoc{
+    position: absolute;
+    top:20%;
+    left: 50%;
+    transform: translate(-50%,-20%);
+}
+.thongbao{
+    position: absolute;
+    top: 30%;
+    font-size: 20px;
+    left:5%;
+}
